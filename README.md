@@ -148,4 +148,4 @@ La configuración es la de desarrollo y no debe exponerse en Internet tal cual:
 
 ## Autor
 
-Vicenç Fernández.
+Mariona Farré Rapias y Vicenç Fernández.
